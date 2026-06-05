@@ -1,0 +1,5 @@
+/* Fix info table icon size */
+.info-table ul li img {
+  width: 52px !important;
+  height: auto;
+}

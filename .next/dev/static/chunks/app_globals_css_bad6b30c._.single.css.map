@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/globals.css"],"sourcesContent":["/* Fix info table icon size */\n.info-table ul li img {\n  width: 52px !important;\n  height: auto;\n}"],"names":[],"mappings":"AACA"}}]
+}
